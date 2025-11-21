@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+ <link rel="stylesheet" href="Index.css">
+
+</head>
+<body>
+
+ 
+<div class="cursor"></div>
+
+<!-- Loading Screen -->
+<div id="loading">
+    <video autoplay muted loop class="videos">
+        <source src="Images/14652015_1920_1080_30fps.mp4" type="video/mp4">
+    </video>
+    <h1 class="welcome-text">WELCOME TO PORTFOLIO</h1>
+    <div class="line"></div>
+</div>
+
+
+
+
+ <!-- Mobile Toggle Button -->
+  <i class="header-toggle bi bi-list"></i>
+
+  <!-- Sidebar -->
+  <header id="header" class="header d-flex flex-column justify-content-center">
+    <nav id="navmenu" class="navmenu"data-aos="zoom-in">
+      <ul>
+        <li><a href="#home" class="active" data-target="home"><i class="bi bi-house"></i><span>Home</span></a></li>
+        <li><a href="#about"  data-target="about"><i class="bi bi-person"></i><span>About</span></a></li>
+        <li><a href="#skill" data-target="skill"><i class="bi bi-lightning-charge" ></i><span>Skills</span></a></li>
+        <li><a href="#fullproject"  data-target="fullproject"><i class="bi bi-images"></i><span>Projects</span></a></li>
+        <li><a href="#certificate" data-target="certificate"><i class="bi bi-award" ></i><span>Certificates</span></a></li>
+        <li><a href="#contact" data-target="contact"><i class="bi bi-envelope" ></i><span>Contact</span></a></li>
+      </ul>
+    </nav>
+</header>
+
+  <!-- Video Background -->
+   <section id="home">
+  <div class="video-container">
+    <video autoplay muted loop playsinline>
+      <source src="Images/13134125_1920_1080_30fps.mp4" type="video/mp4" />
+    </video>
+  </div>
+
+  <!-- Typing Section -->
+  <div class="typing">
+    <h1>Hi, I'm Rajasri</h1>
+    <h2>Software Developer</h2>
+    <a href="#about"><button class="hover-target">AboutMe</button></a>
+  </div>
+  </section>
+
+  <!-- About Section -->
+
+  <section id="about"data-aos="fade-down">
+    <div class="container"data-aos="zoom-in">
+      <h2 class="ab">About Me</h2>
+      <p class="para1">
+        To obtain a challenging position as a Software Developer where I can apply my knowledge in Python, Data Analysis,
+        and Full-Stack Web Development to develop efficient and creative solutions. I aim to contribute to the growth of
+        the organization while continuously improving my technical and professional skills.
+      </p>
+     <a href="Images/rajasri.pdf"> <button id="about-btn"class="hover-target">Download</button></a>
+    </div>
+  </section>
+
+
+<section id="skill"data-aos="fade-up">
+  <div class="title">
+   
+    <h1>My Skills</h1>
+  </div>
+
+  <div class="buttons">
+    <button onclick="showSkills1('frontend')">Frontend</button>
+    <button onclick="showSkills1('backend')">Backend</button>
+    <button onclick="showSkills1('data')">Data Analysis</button>
+    <button onclick="showSkills1('fullstack')">Full Stack</button>
+  </div>
+
+  <div class="skills1-container" id="skills1Container">
+    <p>Select a category to view skills</p>
+  </div>
+   
+   <div>
+
+   </div>
+
+</section>
+<br><br><br>
+
+
+
+
+    <section id="fullproject" data-aos="fade-up-left">
+    <div id="fullpro">
+      <div id="project">
+        <h1>Projects</h1>
+        <p>
+          These projects were built with a focus on responsive design,  
+          user-friendly interfaces, and creative UI/UX using HTML, CSS, and JavaScript.
+        </p>
+      </div>
+
+      <!-- 🌿 Organic Food Website -->
+      <div class="containers"data-aos="zoom-in">
+        <div class="cards">
+          <div class="circles">
+            <img src="Images/vegan (1).gif" class="logos" />
+          </div>
+          <img src="Images/vegetarian.gif" class="product_imgs" />
+          <div class="contents">
+            <h2>Organic Food</h2>
+            <p>Healthy and natural food website designed with smooth animations and vibrant colors.</p>
+            <a href="https://rawcdn.githack.com/rajasridharmaraj/food-websites/120450c68a4616304d71f5129f455a7fe93b9d98/index.html"class="hover-target">View Now</a>
+          </div>
+        </div>
+
+        <div class="text-boxs">
+          <h2>About This Project</h2>
+          <p>
+            The Organic Food Website showcases fresh produce with a modern, eco-friendly layout.  
+            Designed for smooth navigation and a pleasant shopping experience,  
+            highlighting the benefits of healthy eating through interactive UI effects.
+          </p>
+        </div>
+      </div>
+
+      <!-- 🧒 Children Website -->
+      <div class="containers"data-aos="zoom-in">
+        <div class="cards">
+          <div class="circles">
+            <img src="Images/girl.png" class="logos" />
+          </div>
+          <img src="Images/reading.gif" class="product_imgs" />
+          <div class="contents">
+            <h2>Children Website</h2>
+            <p>A colorful, playful website that makes learning and fun interactive for kids.</p>
+            <a href="https://rawcdn.githack.com/rajasridharmaraj/children_web/dc8e05ba89536ce0bc5c77e012a26f474f2fbe16/children.html"class="hover-target">View Now</a>
+          </div>
+        </div>
+
+        <div class="text-boxs">
+          <h2>About This Project</h2>
+          <p>
+            This Children Website is designed with bright visuals and engaging content  
+            to make online learning enjoyable for kids. Animated icons, large fonts,  
+            and vibrant colors ensure both accessibility and entertainment.
+          </p>
+        </div>
+      </div>
+
+      <!-- 🐾 Pets Website -->
+      <div class="containers"data-aos="zoom-in">
+        <div class="cards">
+          <div class="circles">
+            <img src="Images/pet-love.gif" class="logos" />
+          </div>
+          <img src="Images/pet-lover (1).gif" class="product_imgs" />
+          <div class="contents">
+            <h2>Pets Website</h2>
+            <p>A responsive pet care and adoption website with glowing effects and heartwarming visuals.</p>
+            <a href="https://rawcdn.githack.com/rajasridharmaraj/Pets/7389f79fb7e22413ae54e52885e6105111ec4084/index.html"class="hover-target">View Now</a>
+          </div>
+        </div>
+
+        <div class="text-boxs">
+          <h2>About This Project</h2>
+          <p>
+            The Pets Website is a warm and lively design for pet lovers.  
+            It focuses on adoption, pet care tips, and connecting users with shelters.  
+            Smooth hover animations and an elegant purple glow complete the friendly feel.
+          </p>
+        </div>
+      </div>
+
+
+
+            <!-- 🐾 Salon Website -->
+      <div class="containers"data-aos="zoom-in">
+        <div class="cards">
+          <div class="circles">
+            <img src="Images/hairdresser.gif" class="logos" />
+          </div>
+          <img src="Images/hair-cut (1).png" class="product_imgs" />
+          <div class="contents">
+            <h2>Salon Website</h2>
+            <p>A responsive pet care and adoption website with glowing effects and heartwarming visuals.</p>
+            <a href="https://rawcdn.githack.com/rajasridharmaraj/salon-for-women/9773305164aaa084b233b5b8a16e4cae85620eeb/Index.html"class="hover-target">View Now</a>
+          </div>
+        </div>
+
+        <div class="text-boxs">
+          <h2>About This Project</h2>
+          <p>
+          Our salon delivers expert beauty and hair services designed to enhance your natural style.
+        We focus on quality, comfort, and personalized care for every client.
+        Step in and experience professional styling with a touch of luxury.
+
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+<!-- 
+certificate -->
+<section id="certificate"data-aos="zoom-out-left">
+<div class="certificate-section">
+    <h2>Certificates</h2>
+    <p class="cert-about">
+      My professional certifications in <strong>Excel</strong>, <strong>Full Stack Development</strong>, 
+      and <strong>Data Analysis</strong> — showcasing both technical mastery and problem-solving.
+    </p>
+
+    <div class="certificate-container">
+      <!-- Excel -->
+      <div class="certificate-card"data-aos="zoom-out-right">
+        <div class="certificate-inner"></div>
+        <div class="certificate-info">
+        <h3>DCA (Diploma in Computer Applications)</h3>
+        <p>Comprehensive foundation in computer fundamentals, MS Office, internet concepts, and basic programming.</p>
+          <a href="#" class="view-btn"class="hover-target">View Now</a>
+        </div>
+      </div>
+
+      <!-- Full Stack -->
+      <div class="certificate-card"data-aos="zoom-out-right">
+        <div class="certificate-inner"></div>
+        <div class="certificate-info">
+          <h3>Full Stack Development</h3>
+          <p>Developed interactive sites using HTML, CSS, React, Node.js and MongoDB.</p>
+          <a href="#" class="view-btn"class="hover-target">View Now</a>
+        </div>
+      </div>
+
+      <!-- Data Analysis -->
+      <div class="certificate-card"data-aos="zoom-out-right">
+        <div class="certificate-inner"></div>
+        <div class="certificate-info">
+          <h3>Data Analysis</h3>
+          <p>Extracted insights using Python, Excel, and Power BI for visual storytelling.</p>
+          <a href="#" class="view-btn"class="hover-target">View Now</a>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+<!-- 
+contact -->
+<section id="contact">
+<h1 class="contact-title">Contact</h1>
+
+<div class="contact-section"data-aos="fade-down-right">
+  <!-- LEFT: GET IN TOUCH -->
+  <div class="contact-info">
+    <h2>Get in Touch</h2>
+    <p>
+      Let’s connect! Whether you have a question, project idea, or just want to say hi, 
+      I’d love to hear from you. Reach me through the details below.
+    </p>
+
+    <div class="contact-details">
+      <div><i class="bi bi-telephone"></i> +91 9361*****7</div>
+      <div><i class="bi bi-envelope"></i>rajasridharmaraj@gmail.com</div>
+      <div><i class="bi bi-geo-alt"></i> Chennai, India</div>
+    </div>
+
+    <!-- SOCIAL ICON BOX -->
+    <div class="social-box"data-aos="zoom-in-up">
+      <a href="mailto:yourmail@example.com" title="Mail"><i class="bi bi-envelope-fill"></i></a>
+      <a href="https://www.instagram.com" target="_blank" title="Instagram"><i class="bi bi-instagram"></i></a>
+      <a href="https://github.com" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
+      <a href="https://www.linkedin.com" target="_blank" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+    </div>
+  </div>
+
+  <!-- RIGHT: SEND MESSAGE -->
+  <div class="contact-form"data-aos="fade-down-left">
+    <h3>Send Message</h3>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit"class="hover-target">Send Message</button>
+    </form>
+  </div>
+</div>
+</section>
+<br><BR>
+
+
+<div class="gradient-line"></div>
+
+
+  <p class="hero-single">
+ • Full Stack Developer & Data Analyst — crafting visually stunning & functional digital experiences.
+</p>
+
+
+ <div class="social-icons">
+  <a href="mailto:yourmail@gmail.com" target="_blank"><i class="bi bi-envelope-fill"></i></a>
+  <a href="https://www.instagram.com/" target="_blank"><i class="bi bi-instagram"></i></a>
+  <a href="https://www.linkedin.com/" target="_blank"><i class="bi bi-linkedin"></i></a>
+  <a href="https://github.com/" target="_blank"><i class="bi bi-github"></i></a>
+</div>
+
+
+
+
+<footer class="footer">
+  © 2025 Rajasri| Designed with <span class="heart">❤️</span> and Creativity
+</footer>
+
+
+
+
+
+
+
+    
+<script>
+  const toggle = document.querySelector('.header-toggle');
+  const header = document.querySelector('.header');
+  toggle.addEventListener('click', () => {
+    header.classList.toggle('header-show');
+  });
+
+  // ✅ Skills Data
+  const skills1 = {
+    frontend: [
+      { name: "HTML", percent: 95 },
+      { name: "CSS", percent: 90 },
+      { name: "Bootstrap", percent: 85 },
+      { name: "JavaScript", percent: 88 },
+      { name: "ReactJS", percent: 80 }
+    ],
+    backend: [
+      { name: "C", percent: 80 },
+      { name: "Python", percent: 90 },
+      { name: "PHP", percent: 85 },
+      { name: "SQL", percent: 88 }
+    ],
+    data: [
+      { name: "Power BI", percent: 85 },
+      { name: "Excel", percent: 90 }
+    ],
+    fullstack: [
+      { name: "HTML", percent: 95 },
+      { name: "CSS", percent: 90 },
+      { name: "JavaScript", percent: 88 },
+      { name: "PHP", percent: 85 },
+      { name: "Bootstrap", percent: 85 },
+      { name: "ReactJS", percent: 80 },
+      { name: "Python", percent: 90 },
+      { name: "SQL", percent: 88 }
+    ]
+  };
+
+  // ✅ Display skills dynamically
+  function showSkills1(type) {
+    const container = document.getElementById('skills1Container');
+    container.innerHTML = ''; // clear previous
+
+    skills1[type].forEach(skill => {
+      const skill1Box = document.createElement('div');
+      skill1Box.classList.add('skill1-circle');
+      skill1Box.innerHTML = `
+        <div class="inner-circle">
+          <div class="counter" data-target="${skill.percent}">0%</div>
+          <div class="skill1-name">${skill.name}</div>
+        </div>
+      `;
+      container.appendChild(skill1Box); // ✅ Correct variable name
+    });
+
+    startCounter();
+  }
+
+  // ✅ Animate counters and circle progress
+  function startCounter() {
+    const counters = document.querySelectorAll('.counter');
+    counters.forEach(counter => {
+      const target = +counter.getAttribute('data-target');
+      let count = 0;
+      const circle = counter.closest('.skill1-circle');
+      const speed = 15;
+
+      const updateCounter = () => {
+        if (count < target) {
+          count++;
+          counter.innerText = count + '%';
+          circle.style.background = `conic-gradient(#00ffff ${count * 3.6}deg, rgba(255,255,255,0.1) ${count * 3.6}deg)`;
+          setTimeout(updateCounter, speed);
+        } else {
+          counter.innerText = target + '%';
+        }
+      };
+      updateCounter();
+    });
+  }
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init();
+</script>
+<script>
+// Hide loading after 5 seconds (adjust as needed)
+window.addEventListener("load", () => {
+    setTimeout(() => {
+        document.getElementById("loading").style.display = "none";
+        document.getElementById("main-content").style.display = "block";
+    }, 5000); // 5000ms = 5s
+});
+</script>
+
+
+
+
+  <script>
+    const cursor=document.querySelector('.cursor');
+    document.addEventListener('mousemove',e=>{
+      cursor.style.left=e.clientX+'px';
+      cursor.style.top=e.clientY+'px';
+      const b=document.createElement('div');
+      b.classList.add('burst');
+      b.style.left=e.clientX+'px';
+      b.style.top=e.clientY+'px';
+      document.body.appendChild(b);
+      setTimeout(()=>b.remove(),600);
+    });
+  </script>
+
+
+<!-- ✅ Scroll Section Highlight (Fixed Home Highlight Issue) -->
+<script>
+  const navLinks = document.querySelectorAll('.navmenu a');
+  const sections = document.querySelectorAll('section');
+
+  function updateActiveLink() {
+    let current = "home"; // default to home at top of page
+
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 200;
+      const sectionHeight = section.clientHeight;
+
+      if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight - 100) {
+        current = section.getAttribute("id");
+      }
+    });
+
+    // Update active link
+    navLinks.forEach(link => {
+      link.classList.remove("active");
+      if (link.getAttribute("href").includes(current)) {
+        link.classList.add("active");
+      }
+    });
+  }
+
+  window.addEventListener("scroll", updateActiveLink);
+  window.addEventListener("load", updateActiveLink);
+</script>
+
+</body>
+</html>
